@@ -1,3 +1,10 @@
+"""
+scrapers/common.py
+
+Dette fil håndterer standardisering af output, fejlhåndtering og logning.
+
+"""
+
 import time
 import logging
 import traceback

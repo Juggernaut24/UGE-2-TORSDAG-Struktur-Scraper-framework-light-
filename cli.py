@@ -6,7 +6,7 @@ from scrapers.common import setup_logging
 import importlib
 
 SCRAPERS = {
-    
+    "quotes_bs4": "scrapers.bs4.quotes" 
 }
 
 def main():
@@ -16,7 +16,7 @@ def main():
     parser.add_argument("--scraper", required=True, choices=SCRAPERS.keys(), help="Navnet på scraperen der skal køres")
     parser.add_argument("--query", required=False, default=None, help="Søgeord til filtrering (hvis understøttet)")
 
-    args = parser.parser_args()
+    args = parser.parse_args()
 
     module_path = SCRAPERS[args.scraper]
 
