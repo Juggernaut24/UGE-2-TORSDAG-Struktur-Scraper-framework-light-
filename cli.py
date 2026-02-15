@@ -6,7 +6,8 @@ from scrapers.common import setup_logging
 import importlib
 
 SCRAPERS = {
-    "quotes_bs4": "scrapers.bs4.quotes" 
+    "quotes_bs4": "scrapers.bs4.quotes",
+    "country_bs4": "scrapers.bs4.country"
 }
 
 def main():
